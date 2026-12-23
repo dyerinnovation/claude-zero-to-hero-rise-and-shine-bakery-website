@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Orders | Rise and Shine Bakery</title>
+  <meta name="description" content="Order a celebration cake, a pastry box, or bread and pastries. Pickup only, and you pay when you pick up.">
+  <link rel="stylesheet" href="/styles/site.css">
+</head>
+<body>
+  <main class="reading">
+    <h1>Custom Orders</h1>
+    <p>Need a birthday cake, or a box of pastries for the office? Tell us the day, and we'll have it ready.</p>
+    <ul>
+      <li>Cakes need 48 hours' notice.</li>
+      <li>Pastry boxes need 24 hours' notice.</li>
+      <li>Pickup only. Pay at pickup.</li>
+    </ul>
+    <p><a class="cta" href="#order-form">Start Your Order</a></p>
+
+    <form id="order-form" action="/.netlify/functions/order" method="post" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="order-type">Order Type</label>
+        <select id="order-type" name="orderType" required>
+          <option value="">Choose one</option>
+          <option>Celebration Cake</option>
+          <option>Pastry Box</option>
+          <option>Bread and Pastries</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="size">Size or Quantity</label>
+        <input id="size" name="size" type="text" required>
+      </div>
+      <div class="field">
+        <label for="pickup-date">Pickup Date</label>
+        <input id="pickup-date" name="pickupDate" type="date" required>
+      </div>
+      <div class="field">
+        <label for="pickup-time">Pickup Time</label>
+        <input id="pickup-time" name="pickupTime" type="time" required>
+      </div>
+      <div class="field">
+        <label for="message">Message on the Cake (Optional)</label>
+        <input id="message" name="message" type="text">
+      </div>
+      <div class="field wide">
+        <label for="notes">Allergies or Notes (Optional)</label>
+        <textarea id="notes" name="notes" rows="4"></textarea>
+      </div>
+      <p class="wide"><button class="button" type="submit">Send My Order</button></p>
+    </form>
+  </main>
+</body>
+</html>

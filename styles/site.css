@@ -1,0 +1,220 @@
+/* The four brand colours. Every colour on the website comes from these. */
+:root {
+  --brand: #1f5f8b;
+  --accent: #f2a541;
+  --ink: #1d1d1f;
+  --paper: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5em;
+  color: var(--brand);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--brand);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 1.25rem clamp(1.25rem, 5vw, 4rem);
+  border-bottom: 6px solid var(--accent);
+  background: var(--brand);
+}
+
+.site-name {
+  color: var(--paper);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-nav ul { display: flex; flex-wrap: nowrap; }
+
+.site-nav ul {
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  color: var(--paper);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+/* Buttons and the main link on each page */
+.button,
+.cta {
+  display: inline-block;
+  padding: 0.8em 1.6em;
+  border: 0;
+  border-radius: 999px;
+  background: var(--brand);
+  color: var(--paper);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover,
+.cta:hover {
+  background: var(--ink);
+}
+
+/* Page layout */
+.hero {
+  padding: clamp(3rem, 9vw, 7rem) clamp(1.25rem, 5vw, 4rem);
+  background: color-mix(in srgb, var(--accent) 14%, var(--paper));
+  text-align: center;
+}
+
+.lead {
+  max-width: 34rem;
+  margin: 0 auto 1.5em;
+  font-size: 1.25rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem;
+}
+
+.card {
+  padding: 1.75rem;
+  border-top: 5px solid var(--accent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--brand) 6%, var(--paper));
+}
+
+.card p {
+  margin: 0;
+}
+
+.visit {
+  padding: 1rem 1.25rem 4rem;
+  text-align: center;
+}
+
+.visit p {
+  margin: 0 0 0.35em;
+}
+
+.reading {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 4rem;
+}
+
+.message {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 6rem 1.25rem;
+  text-align: center;
+}
+
+/* Order form */
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 14%, var(--paper));
+}
+
+.wide {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.35em;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.6em 0.8em;
+  border: 1px solid color-mix(in srgb, var(--ink) 55%, var(--paper));
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.75rem clamp(1.25rem, 5vw, 4rem);
+  background: var(--brand);
+  color: var(--paper);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: var(--paper);
+}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rise and Shine Bakery</title>
+<meta name="description" content="Fresh bread, warm pastries and custom cakes from a neighborhood bakery in Sacramento. Order online, pick up at the counter.">
+<style>
+:root { --blue: #1f5f8b; --orange: #f2a541; --ink: #1d1d1f; --white: #ffffff; --soft: #fdf3e4; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 1.125rem/1.6 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3 { margin: 0 0 .5em; color: var(--blue); font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); }
+h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
+h3 { font-size: 1.4rem; }
+p { margin: 0 0 1em; }
+section *, form * { min-width: 0; }
+section { padding: clamp(3.5rem, 8vw, 6.5rem) max(1.25rem, calc((100% - 70rem) / 2)); }
+.top { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding: 1rem max(1.25rem, calc((100% - 70rem) / 2)); background: var(--blue); border-bottom: 6px solid var(--orange); }
+.top a { color: var(--white); text-decoration: none; }
+.top .name { font: bold 1.5rem Georgia, "Times New Roman", serif; }
+.top nav { display: flex; flex-wrap: wrap; gap: .25rem 1.6rem; }
+.btn { display: inline-block; padding: .85em 1.8em; border: 0; border-radius: 999px; background: var(--blue); color: var(--white); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--ink); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+#home { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3rem; background: var(--soft); }
+#home p { max-width: 30rem; font-size: 1.3rem; }
+#home img { display: block; width: 100%; height: auto; }
+.menus { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; margin-top: 2rem; }
+.menus ul { margin: 0; padding: 0; list-style: none; }
+.menus li { display: flex; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid #d9dde2; }
+.menus small { display: block; color: #55585e; font-size: .95rem; }
+.menus b { color: var(--blue); font-size: 1.2rem; }
+#orders { background: var(--blue); color: var(--white); }
+#orders h2 { color: var(--white); }
+#orders .cols { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; }
+#orders li { margin-bottom: .5rem; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; padding: 1.75rem; border-radius: 14px; background: var(--white); color: var(--ink); }
+.wide { grid-column: 1 / -1; }
+label { display: block; font-weight: 600; }
+input, select, textarea { display: block; width: 100%; min-height: 3rem; margin-top: .3rem; padding: .6em .8em; border: 1px solid #7d828a; border-radius: 8px; background: var(--white); color: var(--ink); font: inherit; }
+#thanks { padding: 2.5rem; border-radius: 14px; background: var(--white); color: var(--ink); }
+#thanks h3 { font-size: 2rem; }
+#hours .cols, #about .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+#hours dl { display: grid; grid-template-columns: auto 1fr; gap: .6rem 2rem; margin: 0; font-size: 1.2rem; }
+#hours dt { font-weight: 600; }
+#hours dd { margin: 0; overflow-wrap: anywhere; }
+#hours a { color: var(--blue); }
+#about { background: var(--soft); }
+#about blockquote { margin: 0; padding-left: 1.5rem; border-left: 6px solid var(--orange); color: var(--blue); font: 1.9rem/1.35 Georgia, "Times New Roman", serif; }
+footer { padding: 2rem 1.25rem; background: var(--ink); color: var(--white); text-align: center; }
+footer p { margin: 0; }
+@media (max-width: 760px) {
+  #home, .menus, #orders .cols, #hours .cols, #about .cols, form { grid-template-columns: 1fr; }
+  .top { position: static; }
+  .top nav { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#home">Rise and Shine Bakery</a>
+  <nav aria-label="Main menu">
+    <a href="#menu">Menu and Prices</a>
+    <a href="#orders">Custom Orders</a>
+    <a href="#hours">Hours and Location</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <div>
+    <h1>Fresh Bread Every Morning</h1>
+    <p>Warm loaves, buttery croissants and custom cakes, baked for our Sacramento neighbors.</p>
+    <a class="btn" href="#orders">Order a Cake</a>
+  </div>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 520'%3E%3Crect width='640' height='520' rx='28' fill='%23fbe3bf'/%3E%3Ccircle cx='320' cy='330' r='190' fill='%23f2a541'/%3E%3Cg stroke='%23f2a541' stroke-width='12' stroke-linecap='round'%3E%3Cpath d='M320 100V52M205 131l-24-42M435 131l24-42M121 215l-42-24M519 215l42-24'/%3E%3C/g%3E%3Cpath d='M0 372h640v120a28 28 0 0 1-28 28H28a28 28 0 0 1-28-28z' fill='%231f5f8b'/%3E%3Cpath d='M0 372h640v16H0z' fill='%2317496b'/%3E%3Cg%3E%3Cpath d='M46 372c-14-70 34-122 112-122s126 52 112 122z' fill='%23b8692c'/%3E%3Cpath d='M62 372c-8-58 32-104 96-104s104 46 96 104z' fill='%23cf8540'/%3E%3Cg stroke='%23f7dcae' stroke-width='11' stroke-linecap='round' fill='none'%3E%3Cpath d='M112 292q22 20 14 52M154 284q22 22 14 58M196 292q20 18 12 50'/%3E%3C/g%3E%3C/g%3E%3Cg%3E%3Cpath d='M290 372h200v-62a14 14 0 0 0-14-14H304a14 14 0 0 0-14 14z' fill='%23fff'/%3E%3Cpath d='M316 296h148v-54a14 14 0 0 0-14-14H330a14 14 0 0 0-14 14z' fill='%23fff'/%3E%3Cpath d='M290 312a14 14 0 0 1 14-16h172a14 14 0 0 1 14 16q-13 22-25 0-13 24-25 0-13 22-25 0-13 24-25 0-13 22-25 0-13 24-25 0-13 22-25 0-13 24-25 0z' fill='%231f5f8b'/%3E%3Cpath d='M316 242a14 14 0 0 1 14-14h120a14 14 0 0 1 14 14q-12 20-25 0-12 22-24 0-13 20-25 0-12 22-25 0-12 20-24 0-12 20-25 0z' fill='%23f2a541'/%3E%3Cg fill='%231f5f8b'%3E%3Crect x='346' y='188' width='9' height='40' rx='3'/%3E%3Crect x='386' y='182' width='9' height='46' rx='3'/%3E%3Crect x='426' y='188' width='9' height='40' rx='3'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Cpath d='M350 186q-11-12 0-26 11 14 0 26zM390 180q-11-12 0-26 11 14 0 26zM430 186q-11-12 0-26 11 14 0 26z'/%3E%3C/g%3E%3Crect x='276' y='364' width='228' height='12' rx='6' fill='%23fbe3bf'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M514 372c-10-34 14-66 54-66s62 32 50 66q-18-22-50-22t-54 22z' fill='%23cf8540'/%3E%3Cg stroke='%23b8692c' stroke-width='7' stroke-linecap='round'%3E%3Cpath d='M540 318l8 34M568 308v40M596 318l-8 34'/%3E%3C/g%3E%3C/g%3E%3Cg fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' opacity='.85'%3E%3Cpath d='M126 226q-14-18 0-36t0-36M168 218q-14-18 0-36t0-36'/%3E%3C/g%3E%3C/svg%3E" alt="A round loaf, a two-layer birthday cake and a croissant on a blue counter, with the sun coming up behind them">
+</section>
+
+<section id="menu">
+  <h2>Menu and Prices</h2>
+  <div class="menus">
+    <div>
+      <h3>Everyday Bread and Pastries</h3>
+      <p>Baked fresh every morning. No order needed.</p>
+      <ul>
+        <li><span>Sourdough Loaf<small>One loaf</small></span><b>$9</b></li>
+        <li><span>Croissant<small>Each</small></span><b>$4.50</b></li>
+        <li><span>Blueberry Muffin<small>Each</small></span><b>$3.75</b></li>
+        <li><span>Chocolate Chip Cookie<small>Each</small></span><b>$3</b></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Custom Orders</h3>
+      <p>Made to order for birthdays, celebrations and the office.</p>
+      <ul>
+        <li><span>8-Inch Celebration Cake<small>Serves 12</small></span><b>$48</b></li>
+        <li><span>10-Inch Celebration Cake<small>Serves 20</small></span><b>$68</b></li>
+        <li><span>Office Pastry Box<small>12 pieces</small></span><b>$42</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="orders">
+  <div class="cols">
+    <div>
+      <h2>Custom Orders</h2>
+      <p>Need a birthday cake, or a box of pastries for the office? Tell us the day, and we'll have it ready.</p>
+      <ul>
+        <li>Cakes need 48 hours' notice.</li>
+        <li>Pastry boxes need 24 hours' notice.</li>
+        <li>Pickup only. Pay at pickup.</li>
+      </ul>
+    </div>
+    <form id="order-form">
+      <label>Name <input name="name" autocomplete="name" required></label>
+      <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" required></label>
+      <label>Order Type
+        <select name="orderType" required>
+          <option value="">Choose one</option>
+          <option>Celebration Cake</option>
+          <option>Pastry Box</option>
+          <option>Bread and Pastries</option>
+        </select>
+      </label>
+      <label class="wide">Size or Quantity <input name="size" required></label>
+      <label>Pickup Date <input name="pickupDate" type="date" required></label>
+      <label>Pickup Time <input name="pickupTime" type="time" required></label>
+      <label class="wide">Message on the Cake (Optional) <input name="message"></label>
+      <label class="wide">Allergies or Notes (Optional) <textarea name="notes" rows="3"></textarea></label>
+      <div class="wide"><button class="btn" type="submit">Send My Order</button></div>
+    </form>
+    <div id="thanks" tabindex="-1" hidden>
+      <h3>Thank You</h3>
+      <p>We have your order. We will call or email if we have a question. Pay when you pick up.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="cols">
+    <div>
+      <h2>Hours and Location</h2>
+      <p>Come by the counter, or find our stall at the farmers market on Saturday mornings.</p>
+    </div>
+    <dl>
+      <dt>Open</dt><dd>Tuesday to Sunday, 7 AM to 3 PM</dd>
+      <dt>Closed</dt><dd>Mondays</dd>
+      <dt>Visit</dt><dd>2140 Marigold Lane, Sacramento, California</dd>
+      <dt>Call</dt><dd><a href="tel:+19165550142">(916) 555-0142</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hello@riseandshinebakery.example">hello@riseandshinebakery.example</a></dd>
+    </dl>
+  </div>
+</section>
+
+<section id="about">
+  <div class="cols">
+    <div>
+      <h2>Baked by Your Neighbors</h2>
+      <p>Rise and Shine is a neighborhood bakery in Sacramento. Sam Rivera is our owner and head baker, and Jess Park runs the front counter.</p>
+      <p>We bake bread, pastries and custom cakes for the people who live and work around us.</p>
+    </div>
+    <blockquote>Good morning, neighbor. The croissants are still warm.</blockquote>
+  </div>
+</section>
+</main>
+
+<footer><p>Rise and Shine Bakery, a fictional bakery made for this course</p></footer>
+
+<script>
+  const form = document.getElementById('order-form');
+  const thanks = document.getElementById('thanks');
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    form.hidden = true;
+    form.style.display = 'none';
+    thanks.hidden = false;
+    thanks.focus();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "business-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small business website: plain HTML, CSS and Node.js, with nothing extra to install",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test \"tests/*.test.mjs\"",
+    "dev": "node scripts/dev.mjs"
+  }
+}

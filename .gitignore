@@ -1,0 +1,8 @@
+# Secrets stay on this computer
+.env
+
+# Packages, if you ever install any
+node_modules/
+
+# The finished website, made by npm run build
+site/

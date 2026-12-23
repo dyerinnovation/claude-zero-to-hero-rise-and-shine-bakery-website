@@ -1,0 +1,19 @@
+ID,Requirement,Why It Matters,Must or Nice to Have
+R1,The order form asks for the customer's name,So we know who the order is for,Must
+R2,The order form asks for a phone number,So we can call if something is unclear,Must
+R3,The order form asks for an email address,So we can send a confirmation,Must
+R4,"The order form asks for the order type: Celebration cake, Pastry box, or Bread and pastries",So the order goes on the right baking list,Must
+R5,The order form asks for the size or quantity,So we bake the right amount,Must
+R6,The order form asks for the pickup date,So we know which day to bake,Must
+R7,The order form asks for the pickup time,So the order is ready when the customer arrives,Must
+R8,The order form asks for the message on the cake,So the writing is right the first time,Must
+R9,The order form asks for allergies or notes,So we keep every customer safe,Must
+R10,"The order form shows the notice times: cakes need 48 hours, pastry boxes 24 hours",So nobody orders too late,Must
+R11,"The order form says pickup only, pay at pickup",So customers know what to expect,Must
+R12,The customer sees a thank-you message after sending an order,So they know we got it,Must
+R13,"Home has an ""Order a Cake"" button at the top",So ordering is one tap away,Must
+R14,Menu and Prices shows every item with its price,So customers do not have to ask,Must
+R15,Hours and Location shows opening hours and the address,So customers know when and where to pick up,Must
+R16,The page reads well on a phone,Most customers will order from a phone,Must
+R17,About tells the bakery's story in a few lines,So new customers know who we are,Nice to have
+R18,The page shows photos of cakes and pastry boxes,So customers can see what they are ordering,Nice to have
