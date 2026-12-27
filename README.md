@@ -21,7 +21,7 @@ Node.js 22 or later. To check, run `node --version`.
 | Folder or File | What Is Inside |
 |---|---|
 | `pages/` | The four pages: home, Menu and Prices, About and Custom Orders |
-| `styles/site.css` | Every colour and style, with the four brand colours at the top |
+| `styles/site.css` | Every color and style, with the four brand colors at the top |
 | `scripts/build.mjs` | Adds the same header and footer to every page, and writes the finished website |
 | `scripts/dev.mjs` | Runs the website on your own computer |
 | `netlify/functions/order.mjs` | Receives the order form |

@@ -15,9 +15,9 @@ Synergy, solutions, world-class, artisanal, luxurious.
 - Good morning, neighbor. The croissants are still warm.
 - Need a birthday cake? Tell us the day, and we'll have it ready.
 
-## Our Colours
+## Our Colors
 
-| Name | Colour | Where We Use It |
+| Name | Color | Where We Use It |
 |---|---|---|
 | `--brand` | `#1f5f8b` | Deep blue: headings, buttons, the header and the footer |
 | `--accent` | `#f2a541` | Warm orange: lines and soft backgrounds |
