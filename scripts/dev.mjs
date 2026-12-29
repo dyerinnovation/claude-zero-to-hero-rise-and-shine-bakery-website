@@ -47,9 +47,9 @@ async function sendFile(address, response) {
   response.end(await readFile(file));
 }
 
-// Run a function from netlify/functions, the same way Netlify does online.
+// Run the code behind a form from server/, the same way it runs online.
 async function runFunction(name, request, response) {
-  const file = join('netlify', 'functions', `${name}.mjs`);
+  const file = join('server', `${name}.mjs`);
   if (!existsSync(file)) {
     response.writeHead(404);
     response.end('Function not found');
@@ -76,7 +76,7 @@ async function runFunction(name, request, response) {
 const server = createServer(async (request, response) => {
   try {
     const address = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
-    const functionName = address.match(/^\/\.netlify\/functions\/([\w-]+)$/)?.[1];
+    const functionName = address.match(/^\/api\/([\w-]+)$/)?.[1];
 
     if (functionName) await runFunction(functionName, request, response);
     else await sendFile(address, response);

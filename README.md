@@ -24,8 +24,10 @@ Node.js 22 or later. To check, run `node --version`.
 | `styles/site.css` | Every color and style, with the four brand colors at the top |
 | `scripts/build.mjs` | Adds the same header and footer to every page, and writes the finished website |
 | `scripts/dev.mjs` | Runs the website on your own computer |
-| `netlify/functions/order.mjs` | Receives the order form |
+| `server/order.mjs` | Receives the order form. This code runs on the server, not in the visitor's browser. |
 | `tests/` | The checks that `npm test` runs |
 | `content/copy/` | The words for each page |
 | `docs/` | The business brief, the requirements, the brand voice, and the one-page website from Part 1 |
 | `site/` | The finished website. The build makes this folder, so change `pages/` or `styles/` instead. |
+
+Some videos show this folder's old name, `netlify`. It's the same code: `netlify/functions/order.mjs` is now `server/order.mjs`.
